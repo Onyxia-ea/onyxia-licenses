@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/onyxia-banner.svg" alt="ONYXIA EA — Professional MetaTrader 5 Trading Assistant" width="100%">
+  <img src="assets/onyxia-banner.png" alt="ONYXIA EA — Professional MetaTrader 5 Trading Assistant" width="100%">
 </p>
 
 <p align="center">
