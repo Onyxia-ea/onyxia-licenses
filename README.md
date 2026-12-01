@@ -93,6 +93,15 @@ The current public release is **ONYXIA EA v1.11**.
 - [Download v1.11 archive](https://github.com/Onyxia-ea/onyxia-licenses/releases/download/v1.11/ONYXIA.EA.V1.11.rar)
 - [Read the installation guide](docs/INSTALLATION.md)
 
+## User manual
+
+The full user manual (every panel, tool and setting, with screenshots) is published next to the EA. It matches EA **v1.12**.
+
+| Language | Read online | Word file |
+|---|---|---|
+| English | [PDF](docs/manual/Onyxia_EA_User_Guide_EN.pdf) | [DOCX](docs/manual/Onyxia_EA_User_Guide_EN.docx) |
+| فارسی | [PDF](docs/manual/Onyxia_EA_User_Guide_FA.pdf) | [DOCX](docs/manual/Onyxia_EA_User_Guide_FA.docx) |
+
 ## Quick installation
 
 1. Download the release archive from the link above.
@@ -165,6 +174,10 @@ This repository also hosts signed, device-bound license files used by ONYXIA EA.
 نسخه عمومی فعلی: **v1.11**
 
 [مشاهده تمام نسخه‌ها](https://github.com/Onyxia-ea/onyxia-licenses/releases) · [راهنمای نصب فارسی و انگلیسی](docs/INSTALLATION.md)
+
+### راهنمای کاربر
+
+راهنمای کامل کاربر (همه‌ی پنل‌ها، ابزارها و تنظیمات، همراه با تصویر) کنار ربات منتشر شده است: [PDF فارسی](docs/manual/Onyxia_EA_User_Guide_FA.pdf) · [Word فارسی](docs/manual/Onyxia_EA_User_Guide_FA.docx) · [PDF انگلیسی](docs/manual/Onyxia_EA_User_Guide_EN.pdf)
 
 ### راهنمای سریع نصب
 
