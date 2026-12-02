@@ -29,6 +29,8 @@
   &nbsp;·&nbsp;
   <a href="docs/INSTALLATION.md">🛠 Installation guide</a>
   &nbsp;·&nbsp;
+  <a href="https://onyxia-website.onyxiaea.workers.dev/">🌐 Website</a>
+  &nbsp;·&nbsp;
   <a href="https://t.me/OnyxiaEA_Bot">🔑 License bot</a>
   &nbsp;·&nbsp;
   <a href="https://t.me/OnyxiaEA_Support">💬 Support</a>
@@ -179,6 +181,7 @@ This repository also hosts the signed, device-bound license files used by ONYXIA
 
 | Channel | Link |
 |---|---|
+| 🌐 Website | [onyxia-website.onyxiaea.workers.dev](https://onyxia-website.onyxiaea.workers.dev/) |
 | 📣 Telegram channel | [@onyxia_ea](https://t.me/onyxia_ea) |
 | 💬 Customer support | [@OnyxiaEA_Support](https://t.me/OnyxiaEA_Support) |
 | 🔑 License bot | [@OnyxiaEA_Bot](https://t.me/OnyxiaEA_Bot) |
@@ -235,6 +238,7 @@ This repository also hosts the signed, device-bound license files used by ONYXIA
 - کانال تلگرام: [@onyxia_ea](https://t.me/onyxia_ea)
 - پشتیبانی: [@OnyxiaEA_Support](https://t.me/OnyxiaEA_Support)
 - ربات لایسنس: [@OnyxiaEA_Bot](https://t.me/OnyxiaEA_Bot)
+- وب‌سایت: [https://onyxia-website.onyxiaea.workers.dev/](https://onyxia-website.onyxiaea.workers.dev/)
 - ایمیل: [onyxiaea@gmail.com](mailto:onyxiaea@gmail.com)
 - اینستاگرام: [@onyxia_ea](https://www.instagram.com/onyxia_ea)
 
